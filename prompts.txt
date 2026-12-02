@@ -1,0 +1,32 @@
+PROMPTS UTILIZADOS CON LA IA (en orden)
+IA utilizada: Claude (Anthropic)
+Enlace a la conversación: PEGAR_AQUI_EL_ENLACE_COMPARTIDO (claude.ai > Compartir conversación)
+
+--- PROMPT 1 ---
+Tengo un examen práctico de HTML5 y CSS3 sobre el Carnaval de Cádiz. Hay que crear una página con:
+- Cabecera y pie fijos (position: fixed) con mi nombre completo en la cabecera.
+- Menú izquierdo con enlaces y efecto :hover, incluido un enlace a mi carpeta de Google Drive.
+- Tres cajas centrales con Flexbox o Grid con bordes y pie propio: texto, imagen (Gran Teatro Falla)
+  y tabla de 5 columnas (Lunes a Viernes) con la primera columna destacada y la 4ª fila combinada con colspan="5".
+- Pie de página con linear-gradient.
+- Todo el código HTML y CSS comentado por la IA, explicando cada sección y regla clave.
+- Estructura: index.html, agrupaciones.html, css/estilos.css, img/Gran_Teatro_Falla.jpg y prompts.txt, con rutas relativas.
+- Diseño responsive con @media (3 cajas en una columna en móvil) y una segunda página enlazada con la misma estética.
+
+--- PROMPT 2 ---
+Cambia el gradiente por uno más simple, de morado a naranja. Quita casi todos los comentarios y deja solo
+comentarios de una línea. Cabecera morada, página negra, pies de caja y de tabla con fondo blanco,
+enlaces en rojo salvo el de agrupaciones, que es amarillo.
+
+--- PROMPT 3 ---
+En la tabla de la tercera caja: fila de los días en azul, primera columna (Coros y 20:00) y pie de tabla
+combinado en color crema, y bordes de la tabla en blanco.
+
+--- PROMPT 4 ---
+Adapta todas las páginas al estilo de mi index, con comentarios sencillos y no muy largos.
+
+--- PROMPT 5 ---
+Haz el hover del menú más redondeado.
+
+--- PROMPT 6 ---
+Agrega más comentarios en HTML y CSS, pero cortos y escritos de forma sencilla, como los de mi index.

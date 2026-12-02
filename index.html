@@ -1,0 +1,98 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Esto adapta la web al móvil -->
+    <title>Carnaval de Cádiz</title> <!-- Nombre que sale en la pestaña del navegador -->
+    <link rel="stylesheet" href="css/estilos.css"> <!-- Enlaza la hoja de estilos del css para dar estilo -->
+</head>
+
+<body> <!-- Aquí empieza todo lo que se ve en la web -->
+
+    <!-- Cabecera: la franja morada de arriba, siempre fija -->
+    <header>
+        <h1>Examen AW — Pablo Bermúdez Millán</h1> <!-- Título con mi nombre -->
+    </header>
+
+    <div class="contenedor"> <!-- Caja que junta el menú y las 3 cajas -->
+
+        <!-- Menú de la izquierda con los enlaces -->
+        <nav>
+            <h2>Enlaces con hover</h2> <!-- Título del menú -->
+            <ul> <!-- Lista de enlaces -->
+                <li><a href="index.html">Carnaval de Cádiz</a></li> <!-- Lleva a esta misma página -->
+                <li><a href="https://www.google.com" target="_blank" rel="noopener">Google</a></li> <!-- Se abre en otra pestaña -->
+                <li><a href="https://drive.google.com/drive/folders/1h9vdcCY4wZthVHbEBbSxn7uZMmxJiSlo?usp=sharing" target="_blank" rel="noopener">Mi Google Drive</a></li> <!-- Lleva a mi carpeta de Drive -->
+                <li><a href="agrupaciones.html" class="amarillo">Agrupaciones (2.ª web)</a></li> <!-- lleva a la segunda web -->
+            </ul>
+        </nav>
+
+        <main> <!-- Contenido principal: aquí van las 3 cajas -->
+
+            <!-- Caja 1: con texto -->
+            <article class="caja">
+                <h2>Caja Izquierda</h2> <!-- Título de la caja -->
+                <div class="contenido"> <!-- Zona donde va el texto -->
+                    <p>El Carnaval de Cádiz es una fiesta con siglos de historia. Nació en el siglo XVI, cuando
+                       los comerciantes genoveses trajeron a la ciudad costumbres festivas de Italia.</p>
+                    <p>Con el tiempo, el pueblo gaditano lo convirtió en una fiesta propia, basada en la sátira
+                       y el humor. Las agrupaciones (coros, comparsas, chirigotas y cuartetos) cantan letras
+                       ingeniosas que critican la actualidad.</p>
+                    <p>Cada año el Concurso de Agrupaciones del Gran Teatro Falla reúne a miles de aficionados.</p>
+                </div>
+                <footer class="pie-caja">Historia y tradición</footer> <!-- Pie de esta caja -->
+            </article>
+
+            <!-- Caja 2: imagen -->
+            <article class="caja">
+                <h2>Caja Centro</h2>
+                <div class="contenido">
+                    <img src="img/Gran_Teatro_Falla.jpg" alt="Fachada del Gran Teatro Falla de Cádiz"> <!-- Alt por si no carga imagen -->
+                </div>
+                <footer class="pie-caja">Gran Teatro Falla (cádiz)</footer>
+            </article>
+
+            <!-- Caja 3: tabla -->
+            <article class="caja">
+                <h2>Tablas</h2>
+                <div class="contenido">
+                    <table> <!-- Empieza la tabla -->
+                        <tr> <!-- Fila 1: los días de la semana -->
+                            <th>Lun</th> <!-- th es una celda de título -->
+                            <th>Mar</th>
+                            <th>Mié</th>
+                            <th>Jue</th>
+                            <th>Vie</th>
+                        </tr>
+                        <tr> <!-- Fila 2: qué modalidad actúa cada día -->
+                            <td class="destacada">Coros</td> <!-- Primera columna destacada -->
+                            <td>Comp.</td> <!-- td es una celda normal -->
+                            <td>Chirig.</td>
+                            <td>Cuart.</td>
+                            <td>Final</td>
+                        </tr>
+                        <tr> <!-- Fila 3: la hora de cada día -->
+                            <td class="destacada">20:00</td> <!-- Primera columna destacada -->
+                            <td>20:30</td>
+                            <td>20:30</td>
+                            <td>21:00</td>
+                            <td>22:00</td>
+                        </tr>
+                        <tr> <!-- Fila 4: la fila combinada -->
+                            <td colspan="5" class="combinada">Pie de tabla combinado</td> <!-- Cuarta fila: una celda que ocupa las 5 columnas -->
+                        </tr>
+                    </table>
+                </div>
+                <footer class="pie-caja">Pie de la tabla</footer>
+            </article>
+
+        </main>
+    </div>
+
+    <!-- Pie fijo con degradado -->
+    <footer class="pie-fijo">
+        <p>Carnaval de Cádiz — Examen práctico HTML5 y CSS3</p> <!-- Texto del pie -->
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+/* Hace que el borde y el relleno cuenten dentro del tamaño de cada elemento */
+* {
+    box-sizing: border-box;
+}
+
+/* Fondo negro de toda la página y hueco para la cabecera y el pie fijos */
+body {
+    margin: 0;                              /* quita el margen que pone el navegador */
+    font-family: Arial, Helvetica, sans-serif; /* tipo de letra */
+    color: #f0f0f0;                         /* color del texto: casi blanco */
+    background-color: #000000;              /* fondo negro */
+    padding-top: 70px;                      /* hueco para que la cabecera no tape nada */
+    padding-bottom: 70px;                   /* hueco para que el pie no tape nada */
+}
+
+/* Cabecera morada, fija arriba (position: fixed) */
+header {
+    position: fixed;                        /* se queda fija aunque hagamos scroll */
+    top: 0;                                 /* pegada arriba */
+    left: 0;
+    width: 100%;                            /* ocupa todo el ancho */
+    height: 70px;
+    background-color: #6a1b9a;              /* color morado */
+    display: flex;                          /* flex sirve para centrar el título */
+    align-items: center;                    /* centra en vertical */
+    justify-content: center;                /* centra en horizontal */
+    z-index: 10;                            /* se pone por encima del resto */
+}
+
+/* Título de la cabecera */
+header h1 {
+    margin: 0;
+    font-size: 20px;                        /* tamaño de la letra */
+    color: white;
+}
+
+/* Menú a la izquierda y cajas a la derecha */
+.contenedor {
+    display: flex;                          /* pone menú y cajas en horizontal */
+    gap: 20px;                              /* separación entre ellos */
+    padding: 20px;                          /* espacio por dentro */
+}
+
+/* Anchura del menú lateral */
+nav {
+    width: 200px;
+    flex-shrink: 0;                         /* evita que el menú se encoja */
+}
+
+/* Título del menú */
+nav h2 {
+    font-size: 14px;
+    color: #aaaaaa;                         /* gris claro */
+    margin-top: 0;
+}
+
+/* Lista del menú sin puntos */
+nav ul {
+    list-style: none;                       /* quita los puntos de la lista */
+    padding: 0;
+    margin: 0;
+}
+
+/* Enlaces del menú en rojo, sin subrayado */
+nav a {
+    display: block;                         /* el enlace ocupa todo el ancho */
+    padding: 8px 10px;                      /* espacio dentro del enlace */
+    margin-bottom: 4px;                     /* separación con el de abajo */
+    color: #e53935;                         /* rojo */
+    text-decoration: none;                  /* quita el subrayado */
+    border-radius: 20px;                    /* cuanto mayor, más redondo */
+}
+
+/* Efecto hover: fondo blanco al pasar el ratón */
+nav a:hover {
+    background-color: #ffffff;              /* fondo blanco */
+    color: #000000;                         /* letra negra */
+}
+
+/* El enlace de agrupaciones es amarillo */
+nav a.amarillo {
+    color: #ffd600;
+}
+
+/* Las 3 cajas en 3 columnas iguales (CSS Grid) */
+main {
+    flex: 1;                                /* ocupa el espacio que deja el menú */
+    display: grid;                          /* activa la cuadrícula */
+    grid-template-columns: repeat(3, 1fr);  /* 3 columnas del mismo tamaño */
+    gap: 15px;                              /* separación entre cajas */
+}
+
+/* Cada caja con borde, organizada en vertical */
+.caja {
+    display: flex;
+    flex-direction: column;                 /* título, contenido y pie uno debajo de otro */
+    border: 2px solid #6a1b9a;              /* borde morado */
+    border-radius: 6px;                     /* esquinas redondeadas */
+    background-color: #111111;              /* fondo gris muy oscuro */
+    min-height: 380px;                      /* altura mínima de la caja */
+}
+
+/* Título de cada caja */
+.caja h2 {
+    margin: 0;
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;                     /* texto centrado */
+    border-bottom: 1px solid #6a1b9a;       /* línea morada debajo */
+}
+
+/* flex: 1 estira el contenido y empuja el pie de caja hacia abajo */
+.contenido {
+    flex: 1;
+    padding: 15px;
+    font-size: 15px;
+    line-height: 1.5;                       /* espacio entre líneas */
+}
+
+/* Pie de cada caja con fondo blanco */
+.pie-caja {
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    background-color: #ffffff;              /* fondo blanco */
+    color: #000000;                         /* letra negra */
+    border-radius: 0 0 4px 4px;             /* redondea solo las esquinas de abajo */
+}
+
+/* Enlaces dentro de las cajas en rojo */
+.contenido a {
+    color: #e53935;
+}
+
+/* La imagen se ajusta a la caja sin deformarse */
+.contenido img {
+    display: block;
+    width: 100%;                            /* ocupa todo el ancho de la caja */
+    height: auto;                           /* la altura se ajusta sola, sin deformar */
+    border-radius: 4px;
+}
+
+/* Tabla: ocupa todo el ancho de la caja */
+table {
+    width: 100%;
+    border-collapse: collapse;              /* junta los bordes de las celdas */
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Bordes blancos en todas las celdas de la tabla */
+th, td {
+    border: 1px solid #ffffff;
+    padding: 8px 4px;                       /* espacio dentro de cada celda */
+}
+
+/* Fila de los días en azul */
+th {
+    background-color: #1e66d0;              /* azul */
+    color: white;
+}
+
+/* Primera columna destacada en color crema */
+td.destacada {
+    background-color: #f5e6c8;              /* crema */
+    color: #000000;
+    font-weight: bold;                      /* letra en negrita */
+}
+
+/* Fila combinada de pie de tabla, también en crema */
+td.combinada {
+    text-align: center;                     /* texto centrado */
+    background-color: #f5e6c8;
+    color: #000000;
+}
+
+/* Pie fijo con degradado lineal de morado a naranja */
+.pie-fijo {
+    position: fixed;                        /* fijo abajo */
+    bottom: 0;                              /* pegado abajo */
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;                    /* centra el texto en vertical */
+    justify-content: center;                /* centra el texto en horizontal */
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(to right, #6a1b9a, #ff9800); /* degradado de morado a naranja */
+    z-index: 10;
+}
+
+/* Quita el margen del texto del pie */
+.pie-fijo p {
+    margin: 0;
+}
+
+/* Responsive: en pantallas pequeñas las cajas pasan a una sola columna */
+@media (max-width: 800px) {
+
+    /* El menú pasa arriba y las cajas debajo */
+    .contenedor {
+        flex-direction: column;
+    }
+
+    /* El menú ocupa todo el ancho */
+    nav {
+        width: 100%;
+    }
+
+    /* Los enlaces se ponen en fila */
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;                    /* si no caben, pasan a otra línea */
+        gap: 6px;
+    }
+
+    /* Enlaces con fondo oscuro para que se vean como botones */
+    nav a {
+        margin-bottom: 0;
+        background-color: #111111;
+    }
+
+    /* Una sola columna para las cajas */
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    /* Título de la cabecera más pequeño */
+    header h1 {
+        font-size: 15px;
+        text-align: center;
+        padding: 0 8px;
+    }
+
+    /* Las cajas ya no necesitan altura mínima */
+    .caja {
+        min-height: 0;
+    }
+}
